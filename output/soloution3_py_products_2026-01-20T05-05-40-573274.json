@@ -1,0 +1,2304 @@
+{
+  "metadata": {
+    "source": "House Nutrition",
+    "scrapedAt": "2026-01-20T05:05:40.573274",
+    "totalProducts": 81,
+    "listingUrls": [
+      "https://www.housenutrition.tn/brand/biotech-usa",
+      "https://www.housenutrition.tn/brand/animal",
+      "https://www.housenutrition.tn/brand/xtend",
+      "https://www.housenutrition.tn/brand/universal",
+      "https://www.housenutrition.tn/brand/yava-labs",
+      "https://www.housenutrition.tn/brand/longevity-plus",
+      "https://www.housenutrition.tn/brand/real-pharm",
+      "https://www.housenutrition.tn/brand/optimum-nutrition",
+      "https://www.housenutrition.tn/brand/ostrovit",
+      "https://www.housenutrition.tn/brand/kong",
+      "https://www.housenutrition.tn/brand/nutrex",
+      "https://www.housenutrition.tn/brand/kevin-levrone",
+      "https://www.housenutrition.tn/brand/insane-labz",
+      "https://www.housenutrition.tn/brand/bpi"
+    ]
+  },
+  "summary": {
+    "byVerificationStatus": {
+      "ok": 81
+    },
+    "byBrand": {
+      "BioTechUSA": 28,
+      "Animal": 10,
+      "Xtend": 1,
+      "Universal Nutrition": 2,
+      "Yava Labs": 12,
+      "Longevity Plus": 7,
+      "Real Pharm": 2,
+      "Optimum Nutrition": 1,
+      "OstroVit": 1,
+      "Kong Nutrition": 4,
+      "Nutrex": 6,
+      "Kevin Levrone": 3,
+      "Insane Labz": 1,
+      "BPI Sports": 3
+    },
+    "fieldCompleteness": {
+      "titlePresent": 81,
+      "brandPresent": 81,
+      "brandCanonicalPresent": 81,
+      "oldPricePresent": 81,
+      "newPricePresent": 81,
+      "descriptionPresent": 81,
+      "imagesPresent": 81,
+      "productUrlPresent": 81,
+      "flavorsPresent": 80,
+      "packageSizePresent": 42
+    }
+  },
+  "column_fit": {
+    "total": 81,
+    "present_counts": {
+      "title": 81,
+      "brandCanonical": 81,
+      "productUrl": 81,
+      "primaryImage": 81,
+      "oldPrice": 81,
+      "newPrice": 81,
+      "description": 81,
+      "images": 81,
+      "flavors": 80,
+      "packageSize": 42
+    },
+    "fit_ratio": {
+      "title": 1.0,
+      "brandCanonical": 1.0,
+      "productUrl": 1.0,
+      "primaryImage": 1.0,
+      "oldPrice": 1.0,
+      "newPrice": 1.0,
+      "description": 1.0,
+      "images": 1.0,
+      "flavors": 0.9876543209876543,
+      "packageSize": 0.5185185185185185
+    },
+    "overall_fit": 0.951
+  },
+  "products": [
+    {
+      "productUrl": "https://www.housenutrition.tn/product/61",
+      "title": "C4 ORIGINAL 200GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 200.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "C4 Original – Pre WorkoutPréparez-vous à des séances d’entraînement exceptionnelles avec C4 Original, le pre workout phare de Cellucor, conçu pour booster votre énergie, votre force et votre concentration.Formule et Ingrédients ClésC4 Original combine des ingrédients scientifiquement sélectionnés pour optimiser vos performances : Caféine : stimulant naturel pour l’énergie et la concentration Bêta-Alanine : réduit la fatigue musculaire et améliore l’endurance Créatine : favorise la puissance et la force explosive Arginine & N-acétyl-L-tyrosine : soutiennent la circulation et la concentration mentale Vitamines C et B12 : contribuent au métabolisme énergétique normalMode d’Utilisation Mélangez 1 dose (6,5 g) avec 150-200 ml d’eau",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/WhatsApp%20Image%202026-01-01%20at%2013.31.23%20(1)%20(1).webp-6958fa9967689.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/WhatsApp%20Image%202026-01-01%20at%2013.31.23%20(1)%20(1).webp-6958fa9967689.webp",
+      "flavors": [
+        "BLUE GRAPE",
+        "TUTTI FRUTTI",
+        "MILLIONS STRAWBERRY",
+        "CITRUS BERRY",
+        "SOUR BATCH BROS",
+        "FROZEN BOMBSICLE",
+        "COSMIC RAINBOW",
+        "TWISTED LIMEADE",
+        "ORANGE SLICE",
+        "PINEAPPLE HEAD",
+        "MILLIONS BUBBLEGUM",
+        "COTTON CANDY",
+        "WATERMELON",
+        "GRAPE",
+        "TROPICAL"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/122",
+      "title": "CREATINE MONOHYDRATE BIOTECH USA  300GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 300.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Ce complément de haute pureté est la référence absolue pour les sportifs en Tunisie cherchant à améliorer leurs performances lors d'efforts explosifs et intensifs.Tout savoir sur la Créatine Biotech USA 🧪 Boostez vos performances avec la Créatine Monohydrate 100% BioTech USA, le choix numéro 1 pour la musculation en Tunisie.La créatine monohydrate contribue directement à l'amélioration de la puissance physique lors de séries courtes et intenses",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/100CreatineMonohydrate_300g_1l_600x600_b129d8bc-e802-4dd0-b9d4-55af85461ea6.webp-68726c5453da3.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/100CreatineMonohydrate_300g_1l_600x600_b129d8bc-e802-4dd0-b9d4-55af85461ea6.webp-68726c5453da3.webp",
+      "flavors": [
+        "UNFLAVOURED"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/124",
+      "title": "CREATINE REAL 500GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 500.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Créatine Monohydrate 500g – Real Pharm Le must-have des sportifs ambitieux qui veulent repousser leurs limites et atteindre leurs objectifs plus vite Pourquoi l’adopter ?+ Masse Musculaire : active la croissance et booste tes réserves d’énergie + Performances Explosives : gagne en force et puissance à chaque entraînement + Récupération Accélérée : finis les courbatures prolongées, repars plus fort + Clarté Mentale : améliore aussi focus et concentration Comment l’utiliser ?3 à 5g par jour dans de l’eau ou ton shake préféré (avant ou après l’entraînement).Envie de résultats express ? Opte pour la phase de charge : 20g/jour pendant 7 jours",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/real%20pharm%20500.webp-68a057197a6c0.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/real%20pharm%20500.webp-68a057197a6c0.webp",
+      "flavors": [
+        "UNFLAVOURED"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/170",
+      "title": "GH SURGE  90 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Idéal pour les sportifs et bodybuilders, ce complément favorise la vasodilatation, la synthèse de créatine et la récupération musculaire nocturne.Bénéfices clés Favorise la production naturelle d’oxyde nitrique pour une meilleure circulation sanguine Stimule la libération de l’hormone de croissance pendant le sommeil Précurseur de la créatine pour soutenir les efforts intenses Réputé pour la prise de masse musculaire et la récupération nocturne Ingrédients principaux L-Arginine : précurseur de l’oxyde nitrique (NO) et de la créatine L-Ornithine & L-Lysine : optimisent la libération naturelle de l’hormone de croissance Conseils d’utilisationPrendre 3 gélules par jour, de préférence avant le coucher, à jeun, avec un grand verre d’eau",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/ghsurge.webp-68626928512df.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/ghsurge.webp-68626928512df.webp",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/458",
+      "title": "ANIMAL ISOLATE 1.81KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 1.81,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule hautement biodisponible assure une assimilation rapide pour nourrir vos muscles quand ils en ont le plus besoin.Avantages clés : 25 g de protéines pures par dose pour soutenir la croissance et la réparation musculaire Ultra-faible en sucre (1 g) et 0 g de matières grasses pour un apport nutritionnel optimal Digestion rapide et enzymes digestives intégrées pour éviter les ballonnements Texture légère et fluide – mélange instantanément, sans grumeaux Saveurs gourmandes et variées : chocolat, vanille, brownie, cookies & cream Valeurs nutritionnelles (par portion) : Protéines : 25 g Énergie : 130 kcal Sucre : 1 g Graisses : 0 g Mode d’emploi : Mélanger 1 dose dans 250 à 300 ml d’eau ou de lait À consommer après l’entraînement ou entre les repas pour maintenir un apport protéique optimal Pourquoi choisir Animal Whey ? Grâce à sa haute biodisponibilité, sa digestion ultra-rapide et sa formule faible en sucre et en graisses",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/iso%20animal%201.webp-6912483f0dce5.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/iso%20animal%201.webp-6912483f0dce5.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/486",
+      "title": "RC KING MASS XXL",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "💪 Gainer ultra-calorique pour la prise de masse 🍫 Saveur chocolat délicieuse et onctueuse 📦 Format XXL de 10 kg – 22 lbs 🔁 Soutien complet : muscle, récupération & énergie 🔬 Ingrédients clés par portion : 🥩 50g de protéines de haute qualité 🍚 282g de glucides complexes pour l’énergie 🧬 Acides aminés essentiels (BCAA) 💊 Complexe de vitamines & minéraux 🚀 Les avantages de King Mass XXL : ✔️ Favorise une prise de masse musculaire saine ✔️ Soutient une récupération rapide après l’entraînement ✔️ Maintient une bonne santé générale et immunité ✔️ Idéal pour les besoins caloriques élevés 🥤 Facile à utiliser au quotidien 👉 Il suffit de mélanger une portion dans de l’eau ou du lait pour : Augmenter vos apports caloriques Nourrir vos muscles après l’effort Optimiser vos performances sportives 👤 À qui s’adresse King Mass XXL ? ✅ Athlètes professionnels en phase de prise de masse ✅ Passionnés de musculation et fitness ✅ Personnes ayant un métabolisme rapide ou un besoin élevé en calories ✅ Ceux qui veulent un shake complet, pratique et gourmand 📦 Format ultra-économique : 🧃 Pot de 22 lbs / 10 kg ➝ des dizaines de portions pour un excellent rapport qualité/prix 🕒 Conseils d’utilisation : Prenez 1 à 2 portions par jour, selon vos besoins caloriques",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Ronnie_Coleman-removebg-preview.webp-6683d7e68b854.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Ronnie_Coleman-removebg-preview.webp-6683d7e68b854.webp",
+      "flavors": [
+        "COOKIES",
+        "COFFEE FRAPPE",
+        "COOKIES CREAM",
+        "BANANE",
+        "CHOCOLATE",
+        "VANILLE",
+        "CARAMEL",
+        "BANOFFEE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/526",
+      "title": "COMPLEX MASS PRO 6KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 6.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule associe protéines de qualité, glucides énergétiques et créatine, offrant un soutien complet pour vos objectifs de croissance musculaire.Composition par portion (200 g)70 g de protéines : concentré de protéines de lactosérum (WPC) pour favoriser la croissance musculaire et la récupération116 g de glucides : maltodextrine pour une énergie durable pendant et après l’entraînement5 g de créatine monohydrate : améliore puissance, endurance et performances sportivesPoints fortsFormule complète pour une prise de masse efficaceSaveur Chocolat onctueuseHaute digestibilité, facile à mélangerIdéal en post-workout ou en collationConvient aux athlètes, hardgainers et personnes à métabolisme rapideMode d’utilisationMélanger 200 g (≈3,5 cuillères) avec 400-500 ml d’eau ou de laitÀ consommer immédiatement après préparationPrécautions d’emploiNe pas dépasser la dose quotidienne recommandéeDéconseillé pendant la grossesse ou l’allaitement sans avis médicalEn cas d’allergie à un ingrédient, arrêter immédiatement l’utilisation",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/yava_complex_mass_pro_6kg_van.webp-688091ec20cab.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/yava_complex_mass_pro_6kg_van.webp-688091ec20cab.webp",
+      "flavors": [
+        "COOKIES",
+        "COFFEE FRAPPE",
+        "COOKIES CREAM",
+        "BANANE",
+        "CHOCOLATE",
+        "VANILLE",
+        "CARAMEL",
+        "BANOFFEE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/527",
+      "title": "CREATINE YAVA 300GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 300.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Une supplémentation régulière contribue à une meilleure explosivité, une augmentation de la force et une récupération musculaire optimisée.Pourquoi choisir Yava Labs Créatine ? 5 g de créatine monohydrate par dose Soutient la force, la puissance et la prise de masse musculaire Convient aux débutants comme aux athlètes confirmés Aide à améliorer les performances et la récupération Formule simple et efficace Conseils d’utilisationMélanger 1 dose (5 g) avec 200 ml d’eau",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/creatine_300g_01-1.webp-68b0191fc9f03.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/creatine_300g_01-1.webp-68b0191fc9f03.webp",
+      "flavors": [
+        "UNFLAVOURED"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/532",
+      "title": "OMEGA 3 90 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Chaque capsule apporte 1000 mg d’huile de poisson issue d’anchois, dont : 180 mg d’EPA 120 mg de DHA La consommation régulière d’oméga-3 contribue à : Soutenir la santé cardiovasculaire Favoriser le fonctionnement du cerveau Maintenir un taux normal de triglycérides Améliorer le bien-être général Conseils d’utilisation Prendre 1 capsule (1000 mg) par jour, de préférence le matinPrécautions Ne pas dépasser la dose journalière recommandée Les compléments alimentaires ne remplacent pas une alimentation variée et équilibrée Consultez un médecin avant usage en cas de grossesse ou d’allaitement Conservation Conserver le flacon bien fermé, entre 5 et 25°C, à l’abri de la chaleur, de l’humidité et du soleil Ne pas conserver plus de 6 mois après ouverture Tenir hors de portée des enfants La date de péremption et le numéro de lot figurent sur le fond de l’emballage",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/OMEGA.webp-694bdd3ea1b8c.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/OMEGA.webp-694bdd3ea1b8c.webp",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "ORANGE",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/549",
+      "title": "LEAN MASS GAINER 5KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 5.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "✅ Ses points forts : 53g de protéines par portion – Whey rapide + Caséine à digestion lente pour un apport constant +1000 calories propres – parfait pour soutenir vos entraînements les plus intenses Glucides à libération progressive – Avoine + Waxy Maize pour une énergie stable Récupération optimale – recharge du glycogène et soutien musculaire post-workout Saveurs gourmandes : Double Chocolate & Vanilla Cheesecake Idéal après l’entraînement ou entre les repas, Warrior Mass est l’allié ultime pour prendre du muscle sans graisses inutiles",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/lean%20mass%20nutrition.png-68c3d0722cd1e.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/lean%20mass%20nutrition.png-68c3d0722cd1e.png",
+      "flavors": [
+        "COOKIES",
+        "COFFEE FRAPPE",
+        "COOKIES CREAM",
+        "BANANE",
+        "CHOCOLATE",
+        "VANILLE",
+        "CARAMEL",
+        "BANOFFEE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/582",
+      "title": "HYPER MASS 4KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 4.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Idéal pour les programmes de musculation et de haute intensité.Informations nutritionnelles moyennesPar portion de 65 gValeur énergétique : environ 254 kcalProtéines : environ 20 gGlucides : environ 38 gDont sucres : environ 4,9 gFibres alimentaires : environ 5,4 gMatières grasses : environ 1,4 gDont acides gras saturés : environ 0,78 gCréatine monohydrate : environ 3,25 gDont créatine pure : environ 2,9 gSel : environ 0,65 gConseil coach : Mélangez une portion avec de l’eau ou du lait, à consommer après l’entraînement ou entre les repas pour optimiser la prise de masse.",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/biothypermass.webp-686c208c83690.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/biothypermass.webp-686c208c83690.webp",
+      "flavors": [
+        "UNFLAVOURED",
+        "COOKIES",
+        "COFFEE FRAPPE",
+        "COOKIES CREAM",
+        "BANANE",
+        "CHOCOLATE",
+        "VANILLE",
+        "CARAMEL",
+        "BANOFFEE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/583",
+      "title": "HYPER MASS 6.8KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 6.8,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule associe des glucides complexes, des protéines de haute qualité, de la créatine et des fibres, pour soutenir une croissance musculaire progressive et durable.Adapté aussi bien aux débutants qu’aux athlètes confirmés, il offre un excellent compromis entre performance, digestion et contrôle de l’apport énergétique.Points forts nutritionnelsTriCarbo Matrix : apport énergétique progressif20 g de protéines par portion (whey + caséine + isolat)2,9 g de créatine pour la force et la récupération5,4 g de fibres pour le confort digestifValeurs nutritionnelles (par portion de 65 g)254 kcal38 g de glucides (dont 4,9 g de sucres)20 g de protéines2,9 g de créatine5,4 g de fibresUtilisationMélanger 1 dose (65 g) avec 450 ml d’eauAprès l’entraînement les jours de séanceEntre les repas les jours de repos",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/hyper.webp-691eed333c0ce.webp-693c68675ced9.webp-693c68d64e16c.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/hyper.webp-691eed333c0ce.webp-693c68675ced9.webp-693c68d64e16c.webp",
+      "flavors": [
+        "COOKIES",
+        "COFFEE FRAPPE",
+        "COOKIES CREAM",
+        "BANANE",
+        "CHOCOLATE",
+        "VANILLE",
+        "CARAMEL",
+        "BANOFFEE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/651",
+      "title": "WHEY ISOLATE 700 GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 700.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sans concentré, sans sucre ajouté et sans gluten, cette whey offre une digestibilité maximale et un profil aminé puissant pour soutenir vos objectifs.Points forts : 100 % protéines issues d’isolat de lactosérum pour une absorption rapide Enrichie en L-Glutamine (naturelle + ajoutée) et L-Arginine pour booster les performances Plus de 4 g de BCAA par portion pour soutenir l’hypertrophie et réduire la fatigue musculaire Sans sucre (<0,5 g/100 ml), sans gluten et sans huile de palme Contribue à la croissance musculaire, au maintien de la masse musculaire et à la santé osseuse Mode d’emploi : Mélanger 1 dose (25 g = ¾ de mesurette) dans 250 ml d’eau froide Jours d’entraînement : consommer après la séance Jours de repos : consommer à tout moment de la journée À utiliser dans le cadre d’une alimentation variée et équilibrée Précautions et allergènes : Ne pas dépasser la dose recommandée Allergènes : fabriqué dans une usine traitant lait, œufs, soja, arachides, fruits à coque, céleri, poisson, crustacés, mollusques, dioxyde de soufre Produit conforme aux normes européennes sans gluten et sans sucre (<0,5 g / 100 ml prêt à consommer)",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/2278_bc4bd55f72c3.webp-685910947d736.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/2278_bc4bd55f72c3.webp-685910947d736.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/659",
+      "title": "ANABOLIC REAL MASS 3KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 3.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule combine glucides complexes, protéines de qualité et acides aminés essentiels pour favoriser la croissance musculaire et la récupération après des entraînements intensifs.Points clésPrise de masse rapide grâce à un apport calorique élevéGlucides complexes et protéines pour énergie et construction musculaireAcides aminés essentiels pour optimiser la récupérationIdéal pour personnes fines ou métabolisme rapideUtilisationMélanger 1 à 2 doses par jour avec de l’eau ou du laitConsommer entre les repas ou après l’entraînement, selon vos besoins caloriques",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/anabolic%20real%20mass%20chocolate.webp-68a0589919a16.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/anabolic%20real%20mass%20chocolate.webp-68a0589919a16.webp",
+      "flavors": [
+        "COOKIES",
+        "COFFEE FRAPPE",
+        "COOKIES CREAM",
+        "BANANE",
+        "CHOCOLATE",
+        "VANILLE",
+        "CARAMEL",
+        "BANOFFEE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/672",
+      "title": "WHEY XS 2.26KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 2.26,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Mode d’utilisationMélanger 1 scoop avec 200 à 250 ml d’eau ou de laitÀ consommer :Après l’entraînementou entre les repas pour compléter l’apport en protéines Conseil CoachPour de meilleurs résultats, consomme Whey XS après l’entraînement et veille à répartir tes apports en protéines tout au long de la journée",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/whey%20xs.webp-68bf552642c3a.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/whey%20xs.webp-68bf552642c3a.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/742",
+      "title": "PREWORKOUT SHOT - 60ML",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 60.0,
+        "unit": "ml"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Son format 60 ml pratique permet une utilisation simple et efficace, où que vous soyez.Basée sur la formule C4 Original, cette version en shot associe caféine, bêta-alanine CarnoSyn®, arginine et vitamines B, sans sucres ni calories.Points forts150 mg de caféine par shot1,6 g de bêta-alanine CarnoSyn®1 g d’arginineSans sucres ni caloriesFormat nomade et pratiqueConseil coach Prendre 1 flacon (60 ml) 20 à 30 minutes avant l’entraînement",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/7f2e3604-bfb8-4354-a86d-3d08dff890e1.png-693a9d32e0bd9.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/7f2e3604-bfb8-4354-a86d-3d08dff890e1.png-693a9d32e0bd9.png",
+      "flavors": [
+        "TROPICAL",
+        "BLUE GRAPE",
+        "TUTTI FRUTTI",
+        "ICY BLUE RAZZ",
+        "FRUIT PUNCH",
+        "FROZEN BOMBSICLE",
+        "PINEAPPLE HEAD",
+        "COSMIC RAINBOW",
+        "MILLIONS STRAWBERRY",
+        "TWISTED LIMEADE",
+        "ORANGE SLICE",
+        "MILLIONS BUBBLEGUM",
+        "COTTON CANDY",
+        "WATERMELON",
+        "GRAPE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-100-pure-whey-1kg",
+      "title": "Pure Whey BioTech USA",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "À consommer 1 à 2 fois par jour, idéalement après l’entraînement ou en collation protéinée pour soutenir la récupération et la croissance musculaire.💪 BÉNÉFICESFavorise la prise de masse musculaireAccélère la récupération après l’effortHaute teneur en protéines et BCAADigestion facile et excellente solubilitéIdéale pour musculation, fitness et sports intensifs 🧪 COMPOSITIONProtéines de lactosérum (whey concentrée & isolée)Acides aminés essentiels (EAA)BCAA naturellement présents(Les valeurs nutritionnelles exactes peuvent varier selon la saveur",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/100%20pure%20whey%201k%20chocoloat.png-68c309e22bb03.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/100%20pure%20whey%201k%20chocoloat.png-68c309e22bb03.png",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-creatine-monohydrate-300gr",
+      "title": "CREATINE MONOHYDRATE BIOTECH USA  300GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 300.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Ce complément de haute pureté est la référence absolue pour les sportifs en Tunisie cherchant à améliorer leurs performances lors d'efforts explosifs et intensifs.Tout savoir sur la Créatine Biotech USA 🧪 Boostez vos performances avec la Créatine Monohydrate 100% BioTech USA, le choix numéro 1 pour la musculation en Tunisie.La créatine monohydrate contribue directement à l'amélioration de la puissance physique lors de séries courtes et intenses",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/100CreatineMonohydrate_300g_1l_600x600_b129d8bc-e802-4dd0-b9d4-55af85461ea6.webp-68726c5453da3.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/100CreatineMonohydrate_300g_1l_600x600_b129d8bc-e802-4dd0-b9d4-55af85461ea6.webp-68726c5453da3.webp",
+      "flavors": [
+        "UNFLAVOURED"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-100-pure-whey-4kg",
+      "title": "100% PURE WHEY 4KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 4.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Faible en sucres et en graisses, elle est idéale pour les régimes stricts ou les programmes de prise de masse sèche.Avantages clés : 41 g de protéines par portion pour soutenir la croissance musculaire Riche en BCAA et acides aminés essentiels Accélère la récupération et réduit la fatigue post-training Faible en sucres et en graisses, adapté aux régimes stricts Format XXL 4 kg pour un usage prolongé et économique Polyvalente : idéale en shakes, smoothies ou recettes fitness Mode d’emploi : Mélanger 1 portion (56 g) avec 250–300 ml d’eau ou de lait À consommer après l’entraînement ou selon vos besoins en protéines Précautions : Ne pas dépasser la dose journalière recommandée À consommer dans le cadre d’une alimentation équilibrée et d’un mode de vie actif",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/100%20pure%20whey%204k.png-68c30a98e825f.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/100%20pure%20whey%204k.png-68c30a98e825f.png",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-100-pure-whey-23kg",
+      "title": "100% PURE WHEY 2,27KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 2.27,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Avantages clés : 41 g de protéines par portion pour soutenir la croissance musculaire Riche en BCAA et acides aminés essentiels pour une récupération optimale Favorise la récupération post-entraînement et réduit la fatigue musculaire Faible en sucres et en graisses, adapté aux régimes stricts Format généreux de 2.2 kg pour un usage prolongé et pratique Polyvalente : idéale en shakes, smoothies ou recettes enrichies en protéines Mode d’emploi : Mélanger 1 portion (56 g) avec 250–300 ml d’eau ou de lait À consommer après l’entraînement ou selon vos besoins en protéines Précautions : Ne pas dépasser la dose journalière recommandée À utiliser dans le cadre d’une alimentation équilibrée et d’un mode de vie actif",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/vanille%20(1).webp-695d2e532c258.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/vanille%20(1).webp-695d2e532c258.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "CHOCOLATE",
+        "VANILLA",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-hydro-whey-zero-1816-kg",
+      "title": "HYDRO WHEY ZERO 1.816 KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 1.816,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Conçue pour les sportifs exigeants, elle favorise la récupération musculaire, réduit la fatigue et soutient le développement musculaire durable après chaque entraînement intensif.Avantages clés : 80 % de protéines de haute qualité pour nourrir les muscles Hydrolysée pour une absorption ultra-rapide Sans gluten, sucre ni lipides (préparée avec de l’eau) Enrichie en L-glutamine et L-arginine pour une meilleure régénération et moins de fatigue Texture crémeuse et goût agréable pour allier performance et plaisir Mode d’emploi : Mélanger 1 portion dans 250–300 ml d’eau ou de lait Consommer après l’entraînement ou selon vos besoins en protéines Précautions : Ne pas dépasser la dose journalière recommandée À consommer dans le cadre d’une alimentation équilibrée et d’un mode de vie actif",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/hydro%20whey%20zero%20vanilla.webp-68c312b2dc48d.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/hydro%20whey%20zero%20vanilla.webp-68c312b2dc48d.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-iso-whey-zero-black-18kg",
+      "title": "ISO WHEY ZERO BLACK 1.8KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 1.8,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Iso Whey Zero Black – BioTechUSA : Whey Isolate Extrême pour Performance et Croissance Musculaire Iso Whey Zero Black combine un isolat de protéines Native Whey ultra-pur à 90 % avec un complexe d’ingrédients actifs pour soutenir la croissance musculaire, la performance et la récupération",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/WhatsApp%20Image%202025-12-27%20at%2017.31.57.webp-695012a7bdf22.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/WhatsApp%20Image%202025-12-27%20at%2017.31.57.webp-695012a7bdf22.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-brutal-anadrol-90-mega-tabs",
+      "title": "BRUTAL ANADROL 90 MEGA TABS",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule innovante regroupe 24 ingrédients actifs, combinant la puissance de la nature et la science de la performance pour des résultats concrets et durables.Formule complète pour des performances optimalesTesto Blend : Zinc pour soutenir un taux normal de testostérone, améliorer la vitalité, la force et l’enduranceHormonal Activity & Immunity Complex : Vitamine B6 pour réguler l’activité hormonale et renforcer le système immunitaireEnergy & Muscle Matrix : Niacine et magnésium pour un métabolisme énergétique optimal, réduire la fatigue et soutenir le fonctionnement musculaireIngrédients clés et synergieCréatine monohydrate (500 mg/jour) : force explosive et récupération rapideCaféine (75 mg/dose) issue de caféine anhydre et guarana pour un regain d’énergie durableAcides aminés essentiels : Arginine, Ornithine, DAA pour le développement musculaireCoenzyme Q10 : soutien à la production d’énergie cellulaire14 extraits de plantes adaptogènes : Fenugrec, Ashwagandha, Maca, Ginseng, Rhodiola, Chardon-Marie, Brocoli, Épinard… pour la vitalité masculineAvantages de Brutal AnadrolSoutient naturellement la testostérone, la force et la récupérationRéduit la fatigue et stimule l’énergieAméliore la performance musculaire et mentaleContient des extraits végétaux adaptogènesConvient aux hommes actifs et sportifs exigeantsMode d’emploiPrendre 3 gélules par jour avec un grand verre d’eau",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/ButalAnadrol_90caps_250ml_600x600_a55aba3f-034b-43e5-88ab-8973a78ae36b.webp-68ffc12543915.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/ButalAnadrol_90caps_250ml_600x600_a55aba3f-034b-43e5-88ab-8973a78ae36b.webp-68ffc12543915.webp",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-tribulus-maximus",
+      "title": "TRIBULUS MAXIMUS",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Formulé sans stéroïdes et avec des nutriments soigneusement sélectionnés, il s’intègre dans un mode de vie sainComposants (par comprimé)Extrait de Tribulus Terrestris 1500 mg dont saponines 360 mg Émulsifiant : phosphate dicalcique Anti-agglomérants : cellulose microcristalline, sels de magnésium d’acides grasMode d’utilisationPrendre 1 comprimé par jour avec un verre d’eau",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/tribulus.webp-6903d788d0b07.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/tribulus.webp-6903d788d0b07.webp",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-black-test-90-mega-tablets",
+      "title": "BLACK TEST 90 MEGA TABLETS",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule complète associe extraits de plantes, L-arginine, bêta-alanine, HMB et complexe ZMB, sans stéroïdes ni hormonesComposants (par 3 gélules)Extrait de graines de fenugrec 780 mg Extrait de brocoli 233 mg Extrait de fruit de chardon-Marie 225 mg (dont silymarine 180 mg) Extrait de feuille d’épinard 150 mg (dont bêta-ecdystérone 7,5 mg) Bêta-alanine 300 mg L-arginine 682 mg Calcium β-hydroxy-β-méthylbutyrate 150 mg (dont HMB 126 mg) Complexe ZMB : zinc 5 mg, magnésium 75 mg, vitamine B6 1,5 mg Niacine 7,5 mgMode d’utilisationJours d’entraînement : prendre 3 gélules avant l’entraînementJours de repos : prendre 3 gélules le matin",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/BlackTest_90caps_400ml_diszdoboz_bal_600x600_21097598-74d2-4fd5-8b54-bcc7f490c6af.webp-68ffc67cb8b48.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/BlackTest_90caps_400ml_diszdoboz_bal_600x600_21097598-74d2-4fd5-8b54-bcc7f490c6af.webp-68ffc67cb8b48.webp",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-carbox-1kg",
+      "title": "CARBOX 1KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 1.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Grâce à une combinaison de cinq sources de glucides à assimilation variable, Carbox assure une libération progressive de l’énergie et une recharge efficace des réserves de glycogène.Idéal pour les sportifs d’endurance, de force ou de haute intensité, ce complément s’intègre parfaitement avant, pendant ou après l’entraînement.Points forts : Mélange de 5 types de glucides à assimilation rapide et lente Maintien du niveau d’énergie pendant l’effort Recharge efficace des réserves de glycogène après l’entraînement Favorise une meilleure récupération musculaire Sans gluten et facile à digérer Bonne solubilité, facile à mélanger Disponible en version aromatisée pour une consommation agréable Pourquoi choisir Carbox BioTechUSA ? Apporte une énergie prolongée pour les entraînements intensifs Aide à retarder la fatigue musculaire Convient aux sportifs recherchant performance et récupération optimales Adapté aux personnes intolérantes au gluten Conseils d’utilisation : Mélanger 1 portion (50 g) dans 300 à 400 ml d’eau",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Carbox_Flav_1000g_zsak_bal_7896d942-55ba-4188-8295-fc120d4f16a1.webp-6872a0345c318.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Carbox_Flav_1000g_zsak_bal_7896d942-55ba-4188-8295-fc120d4f16a1.webp-6872a0345c318.webp",
+      "flavors": [
+        "BANANE",
+        "BLUEBERRY",
+        "CHOCOLATE",
+        "COOKIES CREAM",
+        "RASPBERRY",
+        "MANGO"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-marine-collagen-240gr",
+      "title": "MARINE COLLAGEN 240GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": {
+        "value": 240.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sans lactose, sans gluten, sans sucres, sans matières grasses et sans huile de palme, elle soutient la formation normale de collagène et contribue au bon fonctionnement de la peau, des vaisseaux sanguins, des os, des cartilages, des dents et des gencivesComposants (par portion de 12 g)Collagène de poisson 10 g Vitamine C 40 mg Arômes : mangue, thé vert-citron Autres ingrédients : selon formulation, sans additifs indésirablesMode d’utilisationMélanger 12 g de poudre (3 cuillères à soupe rases) avec 250 ml d’eau dans un shaker Prendre 1 portion par jour",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/marine%20collagen.webp-68ffcf1384efa.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/marine%20collagen.webp-68ffcf1384efa.webp",
+      "flavors": [
+        "PINEAPPLE",
+        "STRAWBERRY",
+        "ICE TEA",
+        "FOREST FRUITS"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/biotech-usa-l-carnitine-1000",
+      "title": "L-CARNITINE 1000",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BioTechUSA",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Chaque comprimé contient 1000 mg de L-Carnitine L-Tartrate, une forme hautement biodisponible, essentielle pour transporter les acides gras vers les cellules musculaires afin de les convertir en énergie utilisable.Points forts :Favorise la combustion des graisses pendant l’effortAméliore la performance et l’endurance physiqueSoutient la récupération musculaire après l’entraînementContribue à un métabolisme énergétique optimalProduit sans gluten, conforme aux standards de qualité BioTechUSAConseils d’utilisation :Prendre 1 comprimé par jour, de préférence avant l’entraînement, avec beaucoup d’eau.Ne pas dépasser la dose journalière recommandée.Associer à une alimentation équilibrée et à un mode de vie actif.Composition :L-Carnitine L-Tartrate (1000 mg par comprimé)Excipients : cellulose microcristalline, stéarate de magnésium, dioxyde de siliciumAvertissements :Ne pas dépasser la dose quotidienne recommandée.Tenir hors de portée des enfants.À utiliser dans le cadre d’une alimentation équilibrée et d’un mode de vie sain.Boire suffisamment d’eau pendant la journée pour un effet optimal.Pour qui ?Sportifs cherchant à maximiser leurs performancesPersonnes en phase de perte de poidsIndividus souhaitant plus d’énergie au quotidienAdeptes d’un mode de vie actif et équilibré",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/lcarnitine.webp-6903db1b0265e.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/lcarnitine.webp-6903db1b0265e.webp",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES",
+        "ORANGE CREAMSICLE",
+        "APPLE BOMB",
+        "42 PACK"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-animal-isolate-181kg",
+      "title": "ANIMAL ISOLATE 1.81KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": {
+        "value": 1.81,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule hautement biodisponible assure une assimilation rapide pour nourrir vos muscles quand ils en ont le plus besoin.Avantages clés : 25 g de protéines pures par dose pour soutenir la croissance et la réparation musculaire Ultra-faible en sucre (1 g) et 0 g de matières grasses pour un apport nutritionnel optimal Digestion rapide et enzymes digestives intégrées pour éviter les ballonnements Texture légère et fluide – mélange instantanément, sans grumeaux Saveurs gourmandes et variées : chocolat, vanille, brownie, cookies & cream Valeurs nutritionnelles (par portion) : Protéines : 25 g Énergie : 130 kcal Sucre : 1 g Graisses : 0 g Mode d’emploi : Mélanger 1 dose dans 250 à 300 ml d’eau ou de lait À consommer après l’entraînement ou entre les repas pour maintenir un apport protéique optimal Pourquoi choisir Animal Whey ? Grâce à sa haute biodisponibilité, sa digestion ultra-rapide et sa formule faible en sucre et en graisses",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/iso%20animal%201.webp-6912483f0dce5.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/iso%20animal%201.webp-6912483f0dce5.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-advanced-cuts-42pack",
+      "title": "ADVANCED CUTS 42PACK",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Avec 17 ingrédients actifs agissant en synergie, il stimule le métabolisme, accélère la combustion des graisses, réduit l’appétit, élimine l’eau sous-cutanée et améliore la concentration mentale, tout en préservant la masse musculaire.Points forts : Formule complète 8-en-1 avec complexes thermogénique, métabolique, nootropique, anti-cortisol, thyroïdien, diurétique, coupe-faim et absorption optimale 17 ingrédients actifs dont L-Carnitine, Tyrosine, Choline, Caféine et Extrait de Thé Vert Accélère la combustion des graisses et réduit l’appétit Améliore l’énergie mentale et la concentration Préserve la masse musculaire et favorise une apparence plus dense et sculptée Disponible en gélules ou en poudre, avec ou sans stimulants Conseils d’utilisation : Prendre selon les instructions du fabricant, en fonction de la tolérance aux stimulants",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/AnimalCuts_Pills_600.webp-690df32b503c8.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/AnimalCuts_Pills_600.webp-690df32b503c8.webp",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES",
+        "ORANGE CREAMSICLE",
+        "APPLE BOMB",
+        "30 GELULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-pak-44",
+      "title": "ANIMAL PAK44",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Chaque pack contient plus de 80 nutriments hautement assimilables, incluant vitamines, minéraux, acides aminés, antioxydants, enzymes digestives, plantes et carnitine pour soutenir l’énergie, la croissance musculaire et la récupération.Sa nouvelle formule améliore la biodisponibilité grâce à AstraGin® et contient Spectra™, un mélange naturel de 29 fruits, légumes et herbes, offrant un soutien complet pour la santé et la performance.Bénéfices clés Optimise la performance et l’endurance lors des entraînements Augmente l’énergie et la concentration naturellement Soutient la santé mentale et le bien-être général Comble les carences nutritionnelles pour favoriser la croissance musculaire Améliore la récupération et renforce le système immunitaire Points forts de la formule Plus pratique : seulement 8 comprimés par pack L’équivalent de 12 suppléments en un seul pack Contient Spectra™, mélange naturel de fruits, légumes et herbes Enrichi en AstraGin® pour une meilleure absorption Sans caféine ajoutée, énergie naturelle et durable Ingrédients clés Vitamines et minéraux : A, B, C, Zinc, Calcium, etc",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/hZV77odqcahvuBytSo29.webp-69120cbea43f7.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/hZV77odqcahvuBytSo29.webp-69120cbea43f7.webp",
+      "flavors": [
+        "30 PACK",
+        "ORANGE",
+        "120 CAPSULES",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-pak-30",
+      "title": "ANIMAL PAK30",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Chaque pack contient plus de 80 nutriments hautement assimilables, incluant vitamines, minéraux, acides aminés, antioxydants, enzymes digestives, plantes et carnitine pour soutenir l’énergie, la croissance musculaire et la récupération.Sa nouvelle formule améliore la biodisponibilité grâce à AstraGin® et contient Spectra™, un mélange naturel de 29 fruits, légumes et herbes, offrant un soutien complet pour la santé et la performance.Bénéfices clés Optimise la performance et l’endurance lors des entraînements Augmente l’énergie et la concentration naturellement Soutient la santé mentale et le bien-être général Comble les carences nutritionnelles pour favoriser la croissance musculaire Améliore la récupération et renforce le système immunitaire Points forts de la formule Plus pratique : seulement 8 comprimés par pack L’équivalent de 12 suppléments en un seul pack Contient Spectra™, mélange naturel de fruits, légumes et herbes Enrichi en AstraGin® pour une meilleure absorption Sans caféine ajoutée, énergie naturelle et durable Ingrédients clés Vitamines et minéraux : A, B, C, Zinc, Calcium, etc",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/animal-pak-30-packs-.webp-69120d95051fe.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/animal-pak-30-packs-.webp-69120d95051fe.webp",
+      "flavors": [
+        "44 PACK",
+        "ORANGE",
+        "120 CAPSULES",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-pure-creatine",
+      "title": "PURE CREATINE 300GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": {
+        "value": 300.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule micronisée garantit une absorption rapide et un mélange facile dans toutes vos boissons.Chaque portion apporte 5 g de créatine pour soutenir vos entraînements les plus intenses et maximiser vos résultats physiques.Avantages clés : Maximisation de la force et de la masse musculaire Amélioration de l’endurance et des performances sportives Favorise la production d’ATP pour des efforts explosifs Réduction de la fatigue musculaire et accélération de la récupération Soutien des fonctions cognitives et de la concentration Poudre micronisée, sans goût et facile à mélanger Pourquoi choisir Animal Micronized Creatine ? Créatine monohydrate ultra-pure et micronisée pour une absorption optimale Idéale pour tous les sportifs cherchant à améliorer leur force et leur puissance Convient pour la musculation, les sports d’endurance et les efforts explosifs Permet d’optimiser chaque séance d’entraînement et de repousser vos limites Mode d’emploi : Mélanger 1 dose (1 cuillère rase = 5 g) dans 250–350 ml d’eau ou votre boisson préférée À prendre avant ou après l’entraînement pour des résultats optimaux Utilisation quotidienne recommandée pour maximiser les effets Précautions : Ne pas dépasser la dose journalière recommandée Tenir hors de portée des enfants À utiliser dans le cadre d’une alimentation équilibrée et d’un mode de vie actif",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Creatine_300g_Unflavored_2000x2000_da75be3e-c7b6-4ddd-bc1c-c5f880a5dc71.jpg-690f04539a2be.jpg"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Creatine_300g_Unflavored_2000x2000_da75be3e-c7b6-4ddd-bc1c-c5f880a5dc71.jpg-690f04539a2be.jpg",
+      "flavors": [
+        "CHOCOLATE",
+        "VANILLA",
+        "COOKIES CREAM",
+        "BROWNIE BATTER",
+        "UNFLAVOURED"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-animal-stak-21-packs",
+      "title": "ANIMAL STAK21",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Il contribue à améliorer la force, l’énergie, la vitalité et la masse musculaire maigre.Avantages clés Stimule naturellement la testostérone et la GH Réduit les niveaux d’œstrogènes pour un équilibre hormonal optimal Améliore force, endurance et volume musculaire Favorise la congestion musculaire et la circulation sanguine Renforce la vitalité, l’énergie et la récupération Formule avancée à 5 complexes uniques Pro Testosterone Complex – Tribulus Terrestris, Eurycoma Longifolia, Maca… pour amplifier la production naturelle de testostérone Aromatase Combating Complex – Resvératrol, DIM, Calcium D-Glucarate pour réguler les œstrogènes Growth Hormone Support Complex – Stimule la GH, améliore la congestion et la composition corporelle Hormone Amplifying Blend – Carnitine, Agmatine Sulfate, Astaxanthine pour intensifier la réponse hormonale Restorative Support Complex – Ashwagandha, Chardon-Marie, CoQ10 pour soutenir les organes et réduire le stress oxydatif Conseils d’utilisationPrendre 1 pack par jour, de préférence avant l’entraînement ou entre les repas",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Stak_21_Sept2023_1.webp-690f068de9c4b.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Stak_21_Sept2023_1.webp-690f068de9c4b.webp",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-animal-advanced-omega",
+      "title": "ANIMAL ADVANCED OMEGA",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Ce complément fournit des lipides de haute qualité indispensables au bon fonctionnement du cœur, des articulations, du métabolisme et du système immunitaire.Une formule nutritionnelle puissante : 7 sources naturelles d’oméga 3 et 6 : anchois, maquereau, sardine, thon, lin, carthame et bourrache 2100 mg d’oméga-3 par dose 6 g d’acides gras sains Apport équivalent à environ 8 portions de thon par pack Bienfaits clés : Soutient la santé cardiovasculaire et la circulation sanguine Protège les articulations et aide à réduire les inflammations Améliore le métabolisme et favorise la perte de masse grasse Optimise la production hormonale naturelle Renforce le système immunitaire Soutient l’énergie et la récupération chez les sportifsPourquoi choisir Animal Omega ? Complexe avancé d’absorption pour une biodisponibilité maximale Enrichi en EPA, DHA, CLA et sésamine Convient aussi bien à la prise de masse propre qu’aux phases de sèche Formule issue de la gamme Animal, reconnue pour sa qualité et son efficacité Conseils d’utilisation : Animal Omega, prenez une dose (un pack) avec un repas, jusqu'à deux doses par jour selon vos besoins en acides gras essentiels",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Omega_600.webp-690f03463e3f2.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Omega_600.webp-690f03463e3f2.webp",
+      "flavors": null,
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-animal-shaker-go-primal",
+      "title": "ANIMAL - SHAKER GO PRIMAL - 700 ML",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": {
+        "value": 700.0,
+        "unit": "ml"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Caractéristiques principales Plastique de haute qualité sans BPA pour une utilisation sûre Couvercle à visser et bouchon à clapet pour une étanchéité parfaite Mélange homogène garanti grâce à son système de conception robuste Polyvalent et pratique : convient aux protéines, pré-workouts et boissons hydratantes Design robuste et ergonomique pour un transport facile et un style affirmé Le Animal Go Primal Shaker combine praticité, performance et durabilité, pour accompagner vos entraînements et votre routine quotidienne avec efficacité.",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/26238c3e-a00a-4bbf-938e-96c855f5392f.png-6938267b83962%20(1).png-693831e0c1d12.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/26238c3e-a00a-4bbf-938e-96c855f5392f.png-6938267b83962%20(1).png-693831e0c1d12.png",
+      "flavors": [
+        "F45",
+        "BLUE",
+        "BLANC",
+        "FOREST FRUITS",
+        "NOIR",
+        "BATMAN",
+        "BATMAN DARK",
+        "SUPERMAN",
+        "BEAST MODE ON",
+        "GYM HUB",
+        "HN WHITE",
+        "LET THE GAIN BEGAN",
+        "SLAY WEIGHTS",
+        "EVERY DAMN DAY",
+        "BLOOD SWEAT REPEAT"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-animal-titan-shaker",
+      "title": "ANIMAL - TITAN SHAKER - 700ML",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": {
+        "value": 700.0,
+        "unit": "ml"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Caractéristiques principales Sans BPA : matériau sûr pour une utilisation quotidienne Couvercle à visser étanche : évite les fuites et éclaboussures Système de mélange intégré : gorgées homogènes et texture onctueuse Design élégant et résistant : couleur blanche éclatante et construction robuste Transport facile : forme ergonomique adaptée aux déplacements et à la salle de sport Le Animal Titan Shaker allie praticité, style et efficacité, pour des performances maximales à chaque entraînement.",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/888428e8-e5fa-4ef3-b513-4cd5b29933d2.png-693825b938688.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/888428e8-e5fa-4ef3-b513-4cd5b29933d2.png-693825b938688.png",
+      "flavors": [
+        "F45",
+        "BLUE",
+        "BLANC",
+        "FOREST FRUITS",
+        "NOIR",
+        "BATMAN",
+        "BATMAN DARK",
+        "SUPERMAN",
+        "BEAST MODE ON",
+        "GYM HUB",
+        "HN WHITE",
+        "LET THE GAIN BEGAN",
+        "SLAY WEIGHTS",
+        "EVERY DAMN DAY",
+        "BLOOD SWEAT REPEAT"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/animal-animal-primal",
+      "title": "ANIMAL - PRIMAL",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Animal",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "PRIMAL est un pré-entraînement ultra-efficace, formulé scientifiquement avec plus de 20 ingrédients brevetés et éprouvés, conçu pour fournir à votre corps et à votre esprit tout ce dont ils ont besoin pour repousser leurs limites.Énergie maximale et durableGrâce à 300 mg de caféine anhydre, associée à l’extrait de thé vert et aux graines de guarana, PRIMAL délivre une énergie puissante, stable et prolongée, sans nervosité ni chute brutale d’énergie.Concentration et focus avancésLa combinaison de TeaCrine® (50 mg) et de L-tyrosine (1000 mg) améliore la clarté mentale, la concentration et la motivation, vous permettant de rester pleinement concentré sur chaque répétition.Endurance et résistance musculaireLa bêta-alanine (3200 mg) et la taurine (1000 mg) contribuent à retarder la fatigue, réduire l’accumulation d’acide lactique et améliorer l’endurance musculaire lors des entraînements intensifs.Hydratation et récupération optimiséesUn complexe d’électrolytes unique, enrichi en Astragin® (25 mg) et Senactiv® (25 mg), favorise l’absorption des nutriments, améliore la récupération et aide à limiter la transpiration excessive.Congestion musculaire maximaleAvec 6000 mg de 3DPUMP-Breakthrough®, combinant L-citrulline, glycérol à haut rendement et extrait de fruit d’amla, PRIMAL maximise la congestion musculaire pour des performances supérieures.Goût intense et facilité d’utilisationFormule facile à mélanger, sans arrière-goût désagréable, disponible en trois saveurs : Baies du Dragon, Pêche Intense et Bonbon Écrasé.PRIMAL s’adresse aux sportifs exigeants qui recherchent plus d’énergie, plus de concentration et des performances accrues dès le début de l’entraînement.",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/7180098b-b788-4e0b-8056-ec0f3667baa1.png-69394662f1667.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/7180098b-b788-4e0b-8056-ec0f3667baa1.png-69394662f1667.png",
+      "flavors": [
+        "CHOCOLATE ICE CREAM",
+        "WATERMELON"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/xtend-xtend-426gr",
+      "title": "XTEND  BCAA",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Xtend",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Enrichi de 7 grammes d'acides aminés à chaîne ramifiée (BCAA), dont l'efficacité cliniquement prouvée favorise la récupération et la croissance musculaires, XTEND Original intègre également des électrolytes hydratants et des ingrédients de performance supplémentaires",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/1ee14e9d-12a9-4e53-acb8-8d1578458a70.png-69417a62e5247.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/1ee14e9d-12a9-4e53-acb8-8d1578458a70.png-69417a62e5247.png",
+      "flavors": [
+        "GREEN APPLE",
+        "RASPBERRY",
+        "UNFLAVOURED",
+        "MANGO",
+        "200 TABLETS",
+        "180 TABLETS",
+        "SOUR APPLE",
+        "BLUE RASPBERRY"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/universal-100-beef-aminos",
+      "title": "100% BEEF AMINOS",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Universal Nutrition",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "100% Beef Aminos – La puissance du bœuf au service de vos muscles Découvrez 100% Beef Aminos d’Universal Nutrition, un complément ultra-puissant formulé à partir de protéines de bœuf hydrolysées pour une récupération musculaire accélérée, une croissance optimale et une performance sans compromis",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/100-aminos-beef-EAA-TUNISIE-stock-x-nutrition.png-691209137e9c3.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/100-aminos-beef-EAA-TUNISIE-stock-x-nutrition.png-691209137e9c3.png",
+      "flavors": [
+        "GREEN APPLE",
+        "RASPBERRY",
+        "UNFLAVOURED",
+        "MANGO",
+        "BLUE RASPBERRY",
+        "180 TABLETS",
+        "SOUR APPLE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/universal-gh-max-180tablettes",
+      "title": "GH MAX 180 TABS",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Universal Nutrition",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Depuis 1977, Universal Nutrition conçoit des formules fiables et efficaces, distribuées dans plus de 90 pays à travers le monde.Avantages clés : Stimule la production naturelle de GH pour une croissance musculaire optimale Améliore la récupération et les performances physiques Favorise la construction de masse maigre et la force Formule enrichie en arginine et ornithine pour des résultats visibles Idéal pour les bodybuilders et athlètes de force exigeants Utilisation : Jours d’entraînement : prenez 6 comprimés avant la séance Jours de repos : prenez 6 comprimés avant le coucher pour maximiser la libération nocturne de GH Ingrédients : Phosphate dicalcique, lactosérum, acide stéarique, stéarate de magnésium, vernis pharmaceutique",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/gh.webp-6912458495869.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/gh.webp-6912458495869.webp",
+      "flavors": [
+        "GREEN APPLE",
+        "RASPBERRY",
+        "UNFLAVOURED",
+        "MANGO",
+        "200 TABLETS",
+        "BLUE RASPBERRY",
+        "SOUR APPLE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-pure-iso-2kg",
+      "title": "PURE ISO 2KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": {
+        "value": 2.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Avantages clés : 100 % whey isolate pure et filtrée à froid Favorise la croissance et la définition musculaire Absorption rapide pour des résultats immédiats Délicieuses saveurs disponibles Faible en sucres et en graisses Mode d’emploi : Mélanger 30 g de poudre (1 scoop) avec 400 ml d’eau ou de lait Consommer le matin, après l’entraînement ou entre les repas pour maintenir un apport protéique optimal Précautions : Ne pas dépasser la dose quotidienne recommandée Consulter un médecin en cas de grossesse, allaitement ou allergies Ne remplace pas une alimentation équilibrée Peut contenir des traces de gluten, œufs, sésame, noix ou céleri Conservation : Conserver dans un endroit frais et sec, à l’abri de la lumière Garder le sachet bien fermé dans son emballage d’origine Tenir hors de portée des enfants",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/yava_pure_iso_choc_01.webp-687dfd8c67fe7.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/yava_pure_iso_choc_01.webp-687dfd8c67fe7.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-elite-whey-2kg",
+      "title": "ELITE WHEY 2KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": {
+        "value": 2.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Idéale pour les sportifs et passionnés de musculation, cette whey favorise la force, la récupération et l’entretien de la masse musculaire maigre.Points forts : 22 g de protéines par portion pour soutenir la croissance musculaire 5 g de BCAA, dont 2,4 g de leucine, pour l’hypertrophie Favorise la récupération et réduit la fatigue musculaire Saveurs gourmandes pour une consommation plaisir Polyvalente : matin, après entraînement ou avant le coucher Mode d’emploi : Mélanger 30 g (1 cuillère) avec 200 ml d’eau ou de lait À consommer après l’entraînement, au réveil ou avant le coucher pour nourrir vos muscles Précautions : Ne pas dépasser la dose quotidienne recommandée Consulter un professionnel de santé en cas de grossesse ou d’allaitement Ne remplace pas une alimentation équilibrée Éviter en cas d’allergie à un ingrédient",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/yava_elite_vanilla_01.webp-687cfbe6f07aa.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/yava_elite_vanilla_01.webp-687cfbe6f07aa.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-omega-3-90-capsules",
+      "title": "OMEGA 3 90 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Chaque capsule apporte 1000 mg d’huile de poisson issue d’anchois, dont : 180 mg d’EPA 120 mg de DHA La consommation régulière d’oméga-3 contribue à : Soutenir la santé cardiovasculaire Favoriser le fonctionnement du cerveau Maintenir un taux normal de triglycérides Améliorer le bien-être général Conseils d’utilisation Prendre 1 capsule (1000 mg) par jour, de préférence le matinPrécautions Ne pas dépasser la dose journalière recommandée Les compléments alimentaires ne remplacent pas une alimentation variée et équilibrée Consultez un médecin avant usage en cas de grossesse ou d’allaitement Conservation Conserver le flacon bien fermé, entre 5 et 25°C, à l’abri de la chaleur, de l’humidité et du soleil Ne pas conserver plus de 6 mois après ouverture Tenir hors de portée des enfants La date de péremption et le numéro de lot figurent sur le fond de l’emballage",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/OMEGA.webp-694bdd3ea1b8c.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/OMEGA.webp-694bdd3ea1b8c.webp",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "ORANGE",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-creatine-300gr",
+      "title": "CREATINE YAVA 300GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": {
+        "value": 300.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Une supplémentation régulière contribue à une meilleure explosivité, une augmentation de la force et une récupération musculaire optimisée.Pourquoi choisir Yava Labs Créatine ? 5 g de créatine monohydrate par dose Soutient la force, la puissance et la prise de masse musculaire Convient aux débutants comme aux athlètes confirmés Aide à améliorer les performances et la récupération Formule simple et efficace Conseils d’utilisationMélanger 1 dose (5 g) avec 200 ml d’eau",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/creatine_300g_01-1.webp-68b0191fc9f03.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/creatine_300g_01-1.webp-68b0191fc9f03.webp",
+      "flavors": [
+        "UNFLAVOURED"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-vegan-protein-2kg",
+      "title": "VEGAN PROTEIN 2KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": {
+        "value": 2.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Conseils d’utilisation Mélanger 1 dose (30 g) avec 250–300 ml d’eau ou lait végétal Bien secouer et consommer immédiatement Idéal après l’entraînement, comme substitut de repas ou à tout moment pour un apport en protéines Précautions Consultez un professionnel de santé si vous avez des allergies, conditions médicales, ou si vous êtes enceinte ou allaitante Tenir hors de portée des enfants Ce produit complète une alimentation équilibrée et ne doit pas être utilisé comme seule source de nutrition Conservation Conserver dans un endroit frais et sec, à l’abri de la lumière directe Veiller à bien refermer le contenant pour préserver la fraîcheur et éviter toute contamination",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/vegan.webp-694fbd4f13611.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/vegan.webp-694fbd4f13611.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-beef-protein-2kg",
+      "title": "BEEF PROTEIN 2KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": {
+        "value": 2.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Conseils d’utilisation Mélanger 1 dose (30 g) avec 200–300 ml d’eau froide ou de lait Bien secouer et consommer après l’entraînement ou au cours de la journée pour compléter vos besoins en protéines Précautions Ne pas dépasser la dose quotidienne recommandée Ne convient pas aux enfants, femmes enceintes ou allaitantes Consultez un médecin en cas de traitement médical ou de conditions particulières Conservation Conserver dans un endroit sec et frais (<25°C) Garder le contenant bien fermé, à l’abri de la chaleur, de la lumière et de l’humidité",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/premimum%20(1).webp-694fc9d9ec289.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/premimum%20(1).webp-694fc9d9ec289.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-cream-of-rice-1kg",
+      "title": "CREAM OF RICE 1KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": {
+        "value": 1.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Conçue pour les sportifs et les personnes actives, sa formule savoureuse et facile à digérer contribue efficacement au rechargement énergétique, à la récupération musculaire et à la reconstitution des réserves de glycogène",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/cream%20(1).webp-694d4172d5615.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/cream%20(1).webp-694d4172d5615.webp",
+      "flavors": [
+        "LEMON",
+        "MANGO"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-vita-carb",
+      "title": "VITA CARB",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Conseils d’utilisation Mélanger 1 dose (25 g) avec 250–300 ml d’eau ou de votre boisson préférée À consommer une fois par jour, de préférence au cours d’un repas Peut être pris à tout moment de la journée, idéal lors de périodes d’activité intense ou de stress Précautions Consultez un professionnel de santé si vous êtes enceinte, allaitante, sous traitement médicamenteux ou avez des conditions médicales Tenir hors de portée des enfants Ne pas dépasser la dose quotidienne recommandée Conservation Conserver dans un endroit frais et sec, à l’abri de la lumière directe Veiller à bien refermer le contenant pour préserver l’intégrité du produit et éviter l’humidité",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/VITA.webp-694fb04f237f8.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/VITA.webp-694fb04f237f8.webp",
+      "flavors": [
+        "LEMON",
+        "BANANE",
+        "BLUEBERRY",
+        "CHOCOLATE",
+        "COOKIES CREAM",
+        "RASPBERRY"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-collagen-400gr",
+      "title": "COLLAGEN YAVA 400GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": {
+        "value": 400.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule complète agit de l’intérieur pour préserver l’élasticité de la peau, l’hydratation et la mobilité articulaire, tout en contribuant à la récupération musculaire.Chaque dose de 20 g associe des ingrédients soigneusement sélectionnés pour offrir des résultats visibles et durables, aussi bien pour les personnes actives que pour celles soucieuses de leur bien-être et de leur vitalité.Points forts : 10 g de collagène pour soutenir l’élasticité de la peau et réduire les signes du vieillissement Acide hyaluronique pour une hydratation profonde de la peau et une meilleure lubrification des articulations MSM (1,6 g) et glucosamine (1,5 g) pour favoriser la souplesse articulaire et le confort des mouvements Vitamine C pour stimuler la production naturelle de collagène et protéger contre le stress oxydatif Soutient la récupération musculaire et la vitalité générale Poudre ultra-fine à dissolution rapide Saveur ananas agréable pour une prise quotidienne facile Conseils d’utilisation : Mélanger 1 dose (20 g) dans 200 ml d’eau",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/yava_collagen_ananas_01.webp-687cc724a515c.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/yava_collagen_ananas_01.webp-687cc724a515c.webp",
+      "flavors": [
+        "LEMON GREEN TEA",
+        "ICE TEA",
+        "FOREST FRUITS"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-cla-yava-labs",
+      "title": "CLA YAVA LABS",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Conseils d’utilisation Prendre 1 gélule, 1 à 3 fois par jour avec un repas Ne pas dépasser la dose journalière recommandée Précautions Ne pas consommer si vous êtes allergique à l’un des ingrédients Consultez un médecin en cas de grossesse ou allaitement Les compléments alimentaires ne remplacent pas une alimentation variée et équilibrée Adopter un mode de vie sain est recommandé Conservation Conserver dans le contenant d’origine bien fermé, à température ambiante Protéger de la lumière et de l’humidité, température maximale 25°C Tenir hors de portée des enfants La date de péremption et le numéro de lot sont indiqués sur le fond du paquet",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/cla%20(1).webp-694fc24607aea.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/cla%20(1).webp-694fc24607aea.webp",
+      "flavors": [
+        "60 CAPSULES",
+        "90 CAPSULES",
+        "42 PACK",
+        "30 GELULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-l-carnitine-90-capsules",
+      "title": "L-CARNITINE 90 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule épurée, sans ingrédients superflus, garantit une absorption rapide et une excellente tolérance.Avec 90 capsules, ce produit offre 45 portions, parfaitement adaptées à une utilisation quotidienne dans le cadre d’un programme de remise en forme ou de performance.Points forts 900 mg de L-Carnitine pure par portion Favorise l’utilisation des graisses comme source d’énergie Améliore l’endurance et la récupération musculaire Formule simple, sans additifs inutiles 90 capsules – 45 jours d’utilisation Conseils d’utilisationPrendre 2 capsules par jour, de préférence avant l’entraînement ou selon les recommandations d’un professionnel de santé.PrécautionsNe pas dépasser la dose journalière recommandée",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/lcarnitine_01.webp-68862682bdcc0.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/lcarnitine_01.webp-68862682bdcc0.webp",
+      "flavors": [
+        "60 CAPSULES",
+        "ORANGE CREAMSICLE",
+        "APPLE BOMB",
+        "42 PACK",
+        "30 GELULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/yava-labs-multivitamin-60-capsules",
+      "title": "MULTIVITAMIN 60 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Yava Labs",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Conçu pour soutenir le système immunitaire, favoriser la santé digestive et protéger le cœur, ce mélange complet fournit une couverture nutritionnelle optimale, de la Vitamine A à l’Iode.Idéal pour un usage quotidien, Yava Labs MULTI VITAMIN complète parfaitement une alimentation équilibrée et un mode de vie sain, garantissant un soutien global pour votre bien-être.Conseils d’utilisation : Prendre 2 capsules par jour avec un repas",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/multiii.webp-694bdbf395f6f.webp-695bd9e6cf6a4.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/multiii.webp-694bdbf395f6f.webp-695bd9e6cf6a4.webp",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "ORANGE",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/longevity-plus-crealytes-the-doctor-series",
+      "title": "CREALYTES - THE DOCTOR SERIES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Longevity Plus",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Composition par dose (6 g) Créatine monohydrate : 5 g Pipérine : 5 mg Sodium citrate : 150 mg Potassium citrate : 150 mg Magnésium bisglycinate : 100 mg Calcium citrate : 100 mg Caractéristiques Sans sucre Sans colorants Sans OGM Bienfaits Soutient la force et la puissance musculaire Améliore la performance sportive Favorise la récupération Contribue à une bonne hydratation pendant l’effort Conseils d’utilisation Prendre 1 dose (6 g) par jour, avant ou après l’entraînement, à mélanger avec de l’eau ou une boisson de votre choix",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/crealytes%20-%20Copie.webp-6966496d80d5b.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/crealytes%20-%20Copie.webp-6966496d80d5b.webp",
+      "flavors": [
+        "UNFLAVOURED"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/longevity-plus-testo-plus-90-capsules",
+      "title": "TESTO PLUS 90 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Longevity Plus",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "TestoPlus – Complexe Végétal Vitalité & PerformanceTestoPlus est un complément alimentaire à base de plantes, conçu pour soutenir l’énergie, la vitalité et la résistance au stress chez les personnes actives et sportives.Sa formule associe Tribulus terrestris, Ginseng Panax et Rhodiola rosea, trois extraits reconnus pour accompagner la performance physique, la fonction sexuelle et l’équilibre mental au quotidien.Composition par dose journalière : Tribulus terrestris 500 mg · Ginseng Panax 300 mg · Rhodiola rosea 200 mgConseil d’utilisation : Prendre 2 gélules par jour : une le matin et une 30 à 60 minutes avant l’entraînement (ou en début d’après-midi les jours de repos).",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/TESTO_PLUS-removebg-preview.png-6952acb565f3a.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/TESTO_PLUS-removebg-preview.png-6952acb565f3a.png",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/longevity-plus-neuromag-b6-60-capsules",
+      "title": "NEUROMAG B6 60 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Longevity Plus",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Chaque dose apporte 415 mg de bisglycinate de magnésium, une forme hautement biodisponible, ainsi que 6 mg de vitamine B6, essentielle pour l’absorption du magnésium et le bon fonctionnement du système nerveux.Grâce à son action synergique, ce complément aide à réduire la fatigue, favorise une relaxation optimale et contribue au bon fonctionnement des muscles",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/neuro%2060.png-692f293ac8c7d%20(1).png-6938138402cd7.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/neuro%2060.png-692f293ac8c7d%20(1).png-6938138402cd7.png",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "ORANGE",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/longevity-plus-neuromag-b6-30-capsules",
+      "title": "NEUROMAG B6 30 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Longevity Plus",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Il est particulièrement recommandé en cas de stress, crampes musculaires ou troubles du sommeil.Bénéfices clés Favorise la détente et le bien-être musculaire Soutient le fonctionnement du système nerveux Contribue à réduire la fatigue et le stress Forme de magnésium hautement biodisponible Vitamine B6 pour une absorption optimale du magnésium Conseils d’utilisation Prendre 1 à 2 gélules par jour, de préférence le soir après le repas Tenir hors de portée des enfants À consommer dans le cadre d’une alimentation variée et équilibrée",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/neuro%2030.png-692f2906c3202%20(1)%20(1).png-6938161fee287.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/neuro%2030.png-692f2906c3202%20(1)%20(1).png-6938161fee287.png",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "ORANGE",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/longevity-plus-minci-plus-60-gelules",
+      "title": "MINCI PLUS 60 GELULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Longevity Plus",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Pourquoi choisir Minci Plus – Longevity Plus ? Formule naturelle à base de plantes Action globale : poids, drainage, énergie et détox Idéal dans une démarche de bien-être et de longévité Convient aux personnes actives souhaitant affiner leur silhouette tout en préservant leur vitalité Minci Plus Longevity Plus est un allié efficace pour retrouver légèreté, énergie et équilibre durable, jour après jour",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/a243cc4c-df4a-4c60-85c3-33e86898cfc3.png-69430fb37049a.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/a243cc4c-df4a-4c60-85c3-33e86898cfc3.png-69430fb37049a.png",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES",
+        "ORANGE CREAMSICLE",
+        "APPLE BOMB",
+        "42 PACK",
+        "30 GELULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/longevity-plus-longevity-plus-immuno-boost-60-capsules",
+      "title": "IMMUNO-BOOST  60 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Longevity Plus",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa synergie de vitamine D3 (2 000 UI) et vitamine C (350 mg) protège les cellules et renforce les défenses naturelles.Conseil coach : Prendre 1 à 2 gélules par jour, de préférence le matin, avec un verre d’eau, au cours d’un repas.",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/immuno%201.png-692f484f1fe1b%20(1).png-69380f42b5774.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/immuno%201.png-692f484f1fe1b%20(1).png-69380f42b5774.png",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "ORANGE",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/longevity-plus-longevity-plus-longy-fer-60-capsules",
+      "title": "LONGY-FER - 60 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Longevity Plus",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Longy-Fer – Fer Bisglycinate, Vitamines C & B12Longy-Fer est un complément alimentaire premium qui fournit du fer bisglycinate hautement assimilable, associé à la vitamine C et à la vitamine B12 active (méthylcobalamine), pour soutenir l’énergie, l’endurance, le système immunitaire et les fonctions cognitives.Conseil coach : Prendre 1 à 2 gélules par jour, de préférence le matin à jeun ou entre les repas, avec un verre d’eau",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/longy%20fer%20-%20Modifi%C3%A9.png-69380d90a2672.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/longy%20fer%20-%20Modifi%C3%A9.png-69380d90a2672.png",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "ORANGE",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/real-pharm-vitamin-shock-300gr",
+      "title": "VITAMIN SHOCK  300GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Real Pharm",
+      "packageSize": {
+        "value": 300.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Cette formule allie science moderne et traditions ayurvédiques pour offrir un soutien global à l’énergie, à la récupération et au bien-être mental.Bénéfices clésRéduction du stress et de l’anxiété grâce à l’ashwagandhaSoutien de l’énergie et des défenses naturelles avec vitamines C, B6, B12 et magnésiumRécupération musculaire et résistance physique amélioréesConcentration et clarté mentale renforcéesProtection cellulaire contre le stress oxydatif via vitamine E, sélénium et zincSanté osseuse et articulaire soutenue par calcium et manganèseÉquilibre hormonal naturel pour un bien-être globalComposition par portionVitamine C : 240 mgVitamine E : 36 mgBiotine : 150 µgVitamine A : 2400 µgFer : 42 mgZinc : 30 mgCuivre : 3 mgManganèse : 6 mgSélénium : 165 µgIode : 450 µgMagnésium : 180 mgCalcium : 120 mgVitamine B6 : 4,2 mgVitamine B12 : 7,5 µgAshwagandha standardisée : 7 % withanolidesConseils d’utilisationPrendre 1 portion par jour avec un grand verre d’eau, de préférence pendant un repas",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/vitamin%20(1).webp-69143cacc6085.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/vitamin%20(1).webp-69143cacc6085.webp",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "120 CAPSULES",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/real-pharm-beta-alanine-mx-endurance-300gr",
+      "title": "BETA-ALANINE MX ENDURANCE 300GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Real Pharm",
+      "packageSize": {
+        "value": 300.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Points clés : Améliore l’endurance musculaire Retarde l’apparition de la fatigue Permet d’augmenter l’intensité et le volume d’entraînement Idéal pour sports de force, HIIT, CrossFit, cardio et sports de combat Utilisation : Prendre 1 portion avant l’entraînement",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/beta.webp-69143ce289842.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/beta.webp-69143ce289842.webp",
+      "flavors": [
+        "SOUR APPLE",
+        "BLUE RASPBERRY",
+        "GREEN APPLE",
+        "RASPBERRY",
+        "UNFLAVOURED",
+        "200 TABLETS",
+        "MANGO",
+        "180 TABLETS"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/optimum-nutrition-micronised-creatine-317g",
+      "title": "MICRONISED CREATINE ON 317G",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Optimum Nutrition",
+      "packageSize": {
+        "value": 317.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Elle constitue un complément idéal pour les sportifs cherchant à maximiser leur force, leur endurance et leur prise de masse musculaire.Cette poudre micronisée est particulièrement adaptée aux entraînements de musculation et de fitness, favorisant la performance et le développement musculaire, que ce soit pour une prise de masse pure ou sèche.Caractéristiques clés : Créatine monohydrate micronisée, très digestible Poudre neutre, facile à incorporer à vos boissons ou shakes Améliore les performances lors d’efforts courts et intenses Favorise la prise de masse musculaire et la définition Excellent rapport qualité-prix Pourquoi choisir Optimum Nutrition Micronised Creatine ? Référence de qualité en nutrition sportive reconnue mondialement Mélange facile et goût neutre pour une utilisation flexible Effets rapidement perceptibles sur force et endurance Idéal en combinaison avec Gold Standard Whey pour un apport optimal en protéines Mode d’emploi : Mélanger 1 dose (≈3 g) dans votre boisson préférée ou un shaker de protéines À consommer quotidiennement, de préférence après l’entraînement Peut être combiné avec d’autres compléments pour maximiser la prise de masse et la récupération Précautions : Ne pas dépasser la dose journalière recommandée Tenir hors de portée des enfants À utiliser dans le cadre d’une alimentation équilibrée et d’un mode de vie actif",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/f59ed25b-7c96-436c-97d9-8c32a416da33.png-694427c849098.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/f59ed25b-7c96-436c-97d9-8c32a416da33.png-694427c849098.png",
+      "flavors": [
+        "UNFLAVOURED"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/ostrovit-vitamin-d3k2-90-tabs",
+      "title": "VITAMIN D3+K2 90 TABS",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "OstroVit",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Ce produit de haute qualité est disponible sous forme de comprimés faciles à avaler et a été développé pour les personnes qui souhaitent compléter leur alimentation quotidienne avec des ingrédients de valeur.90Tablettesemballé90Portionsemballé1Tablette1 portion = 1 compriméSource de vitamine D3 - une portion du produit apporte à l'organisme 2000 UI de cholécalciférol.Source de vitamine K2 MK-7 - une portion du complément alimentaire contient 100 µg de ménaquinone-7-MK-7, la forme de vitamine K2 la mieux absorbée par le corps humain.1 portion = 1 comprimé.Performance - l'emballage du produit contient 90 comprimés, ce qui est suffisant pour trois mois de supplémentation régulière.Forme pratique - comprimés faciles à avaler pour une supplémentation sans problème.OstroVit Vitamine D3 et K2 - un complément alimentaire hautement biodisponibleVitamine D3, également connu sous le nom de cholécalciférol, est un composé chimique organique stéroïdien qui appartient au groupe des vitamines liposolubles",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/eng_pm_OstroVit-Vitamin-D3-K2-90-tablets-16704_1.webp-691ace955124b.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/eng_pm_OstroVit-Vitamin-D3-K2-90-tablets-16704_1.webp-691ace955124b.webp",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "ORANGE",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/kong-straps",
+      "title": "STRAPS",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Kong Nutrition",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Indispensables pour les exercices lourds comme les tractions, rowing, deadlift ou shrugs, ils offrent un maintien sécurisé et une excellente durabilité, même sous fortes charges.Conçus avec des matériaux résistants et confortables, ils assurent une tenue optimale au poignet tout en limitant les frottements, pour des entraînements plus sûrs et plus efficaces.",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/straps-removebg-preview.png-6952e7dd411b5.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/straps-removebg-preview.png-6952e7dd411b5.png",
+      "flavors": [
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "ALL COLORS"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/kong-serre-poignet",
+      "title": "SERRE POIGNET",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Kong Nutrition",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Serre-poignets – Soutien et stabilité Les serre-poignets sont conçus pour offrir un soutien optimal et une stabilité renforcée des poignets lors d’exercices physiques intensifs",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/serre-poignet-wrist-wraps-kong-stock-x-nutrition-tunisia.png-652c16496f208.webp-65eaef6f22283.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/serre-poignet-wrist-wraps-kong-stock-x-nutrition-tunisia.png-652c16496f208.webp-65eaef6f22283.webp",
+      "flavors": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/kong-ceinture",
+      "title": "CEINTURE",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Kong Nutrition",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa forme anatomique, plus large à l’arrière, épouse la courbure naturelle de la colonne vertébrale afin de réduire la pression sur les disques lombaires et d’améliorer la posture pendant les exercices de musculation et de levage de charges tels que les squats, deadlifts et soulevés de terre",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/KONG---CEINTURE---L.png-657b0fd6c0ff6.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/KONG---CEINTURE---L.png-657b0fd6c0ff6.png",
+      "flavors": [
+        "M",
+        "ALL COLORS"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/kong-gant-kong",
+      "title": "GANT KONG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Kong Nutrition",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Taille : Les gants XXL sont conçus pour s'adapter à des mains plus grandes, offrant un meilleur confort et une meilleure liberté de mouvement.Matériaux : Les gants peuvent être fabriqués à partir de divers matériaux, tels que le cuir, le néoprène, le caoutchouc ou d'autres matériaux résistants et durables.Protection : Les gants, quelle que soit leur taille, peuvent être conçus pour offrir une protection contre les coupures, les abrasions, les impacts ou d'autres risques spécifiques selon l'utilisation prévue.Ajustement : Certains modèles de gants XXL peuvent avoir des caractéristiques d'ajustement personnalisé pour assurer un bon maintien et une protection optimale.Usage spécifique : Certains gants XXL peuvent être conçus pour des applications spécifiques, comme la construction, l'industrie, le jardinage, ou d'autres activités nécessitant une protection des mains.",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/2-PhotoRoom.png-PhotoRoom.png-652c1890a3144.webp-65e3139dc6d07.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/2-PhotoRoom.png-PhotoRoom.png-652c1890a3144.webp-65e3139dc6d07.webp",
+      "flavors": [
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "ALL COLORS"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/nutrex-lipo6-black-60capsules",
+      "title": "LIPO6 BLACK 60CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Nutrex",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Idéal pour les périodes de sèche ou les programmes sportifs intensifs, il favorise une définition musculaire rapide tout en maintenant la masse musculaire maigre.Points forts : Capsule unique par jour pour une cure de 30 à 60 jours Technologie “intelligente” ciblant les récepteurs adrénergiques Résultats visibles dès la première prise Soutien du métabolisme énergétique et maintien musculaire Formule enrichie avec café vert, Coleus Forskohlii et vitamine B3 Double action : perte de graisse et préservation de la masse musculaire Conseils d’utilisation : Prendre 1 capsule par jour, de préférence le matin",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Lipo6-BlackUC-60.webp-687bad6a156bf.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Lipo6-BlackUC-60.webp-687bad6a156bf.webp",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES",
+        "ORANGE CREAMSICLE",
+        "APPLE BOMB",
+        "42 PACK",
+        "30 GELULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/nutrex-creatine-monohydrate-1kg",
+      "title": "CREATINE MONOHYDRATE 1KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Nutrex",
+      "packageSize": {
+        "value": 1.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Validée par de nombreuses études scientifiques, elle est l’un des compléments les plus efficaces pour améliorer les performances sportives et favoriser le développement d’une masse musculaire sèche.Grâce à sa forme micronisée, cette créatine offre une solubilité parfaite et une absorption rapide, sans inconfort digestif, permettant une utilisation simple et efficace pour tous les sportifs.Avantages clés : Augmente la force et la puissance explosive Favorise la prise de muscle et le volume Améliore l’endurance et retarde la fatigue Accélère la régénération de l’ATP pour des entraînements intenses Micronisée pour une absorption rapide et sans inconfort Convient à la musculation, crossfit, course et sports explosifs Pourquoi choisir Nutrex Créatine Monohydrate ? Produit micronisé pour une dissolution et absorption optimales Référence scientifique reconnue et validée Complément sûr et efficace pour repousser vos limites Idéal pour les sportifs recherchant force, puissance et performance Mode d’emploi : Mélanger 1 dose dans 250 ml d’eau ou votre boisson préférée Consommer 1 à 2 fois par jour, de préférence quotidiennement pour des résultats optimaux Précautions : Ne pas dépasser la dose journalière recommandée Tenir hors de portée des enfants Utiliser dans le cadre d’une alimentation équilibrée et d’un mode de vie actif",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Creatine-200.webp-689b68479917d.webp-689c9a234eedb.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Creatine-200.webp-689b68479917d.webp-689c9a234eedb.webp",
+      "flavors": [
+        "UNFLAVOURED"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/nutrex-anabol-hardcore-60capsules",
+      "title": "ANABOL HARDCORE 60CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Nutrex",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule innovante repose sur des ingrédients actifs puissants, sélectionnés pour optimiser l’environnement anabolique et maximiser les résultats à l’entraînement.Grâce à une combinaison unique incluant la dicyclopentanone et différents esters de 6-cétodiosgénine, chaque dose de 2 capsules liquides offre une absorption rapide et une efficacité optimale, idéale pour les sportifs exigeants souhaitant repousser leurs limites physiques.Bénéfices clés Soutien du système hormonal pour favoriser la prise de masse musculaire Optimisation de la synthèse protéique Capsules liquides pour une assimilation rapide et efficace Développement musculaire plus dense et plus sec Ingrédients actifs (pour 2 capsules) 150,2 mg d’actifs comprenant : dicyclopentanone, acétate, propionate, cypionate et décanoate de 6-cétodiosgénine, acétate d’hécogénine Public concernéConvient aux adultes, hommes et femmes, engagés dans un programme d’entraînement intensif et recherchant une progression musculaire avancée.Conseils d’utilisationPrendre 1 capsule liquide le matin et 1 capsule liquide le soir",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Anabol-Hardcore-2024-FR.webp-689c61333f836.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Anabol-Hardcore-2024-FR.webp-689c61333f836.webp",
+      "flavors": [
+        "90 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/nutrex-tribulus-1400-90-capsules",
+      "title": "TRIBULUS 1400 90 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Nutrex",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Idéal pour les hommes actifs, ce complément favorise la force, l’énergie et la vitalité au quotidien.Bienfaits principaux Favorise la force et la masse musculaire sèche Améliore la libido et les performances sexuelles Stimule énergie et vitalité Contribue à l’équilibre hormonal Conseils d’utilisationPrendre 2 gélules, 1 à 2 fois par jour avec un repas",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Tribulus_b06b235d-814e-4565-9d0c-438f9a7cb2b8.webp-689c996c4bf42.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Tribulus_b06b235d-814e-4565-9d0c-438f9a7cb2b8.webp-689c996c4bf42.webp",
+      "flavors": [
+        "90 CAPSULES",
+        "60 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/nutrex-lipo6-stim-free-60capsules",
+      "title": "LIPO6 STIM-FREE 60CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Nutrex",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Accélérez votre métabolisme et réduisez les envies pour des résultats visibles et durables.Points forts : Brûle-graisses efficace sans stimulants Contrôle de l’appétit et réduction des envies Accélère le métabolisme et la dépense calorique Optimise l’absorption des ingrédients et soutient l’énergie naturelle Conseils d’utilisation : Prendre 1 gélule matin et 1 gélule soir, tous les jours",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Lipo6-StimFree-V2-Fr.webp-689c9b2754b1d.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Lipo6-StimFree-V2-Fr.webp-689c9b2754b1d.webp",
+      "flavors": [
+        "60 CAPSULES",
+        "90 CAPSULES",
+        "ORANGE CREAMSICLE",
+        "APPLE BOMB",
+        "42 PACK",
+        "30 GELULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/nutrex-vitadapt-complete-90-capsules",
+      "title": "VITADAPT COMPLETE  90 CAPSULES",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Nutrex",
+      "packageSize": null,
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa combinaison de vitamines, minéraux et adaptogènes de haute qualité protège le corps contre le stress et optimise la performance physique et mentale.Grâce à sa biodisponibilité exceptionnelle, Vitadapt favorise une meilleure assimilation des nutriments, améliore la récupération musculaire, et soutient la force et la vitalité au quotidien.Bénéfices clés Augmente l’énergie et l’endurance pour des entraînements plus intenses Améliore la clarté mentale et réduit la fatigue Soutient la récupération musculaire et renforce le système immunitaire Multivitamines complètes pour une performance athlétique optimale Adaptogènes pour réduire le stress et protéger le corps Conseils d’utilisation Prendre 1 portion (3 gélules) avec le premier repas de la journée Utiliser quotidiennement pour des résultats optimaux Tenir hors de portée des enfants",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/Vitadapt.webp-689c9ab51b9e2.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/Vitadapt.webp-689c9ab51b9e2.webp",
+      "flavors": [
+        "30 PACK",
+        "44 PACK",
+        "ORANGE",
+        "60 CAPSULES",
+        "100 CAPSULES"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/kevin-levrone-whey-gold-2kg",
+      "title": "WHEY GOLD 2KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Kevin Levrone",
+      "packageSize": {
+        "value": 2.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Chaque portion apporte 23 g de protéines avec une faible teneur en sucres, idéale pour les sportifs et les personnes actives.Conseil coach : Mélanger 1 dose (30 g) avec de l’eau ou du lait",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/gold_1-removebg-preview.webp-6952af747f169.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/gold_1-removebg-preview.webp-6952af747f169.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCOLATE BROWNIE",
+        "CHOCO-CARAMEL",
+        "COCO-MILK",
+        "CHOCOLATE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/kevin-levrone-kevin-levrone-shaaboompump-385gr",
+      "title": "KEVIN LEVRONE - SHAABOOMPUMP-- 385GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Kevin Levrone",
+      "packageSize": {
+        "value": 385.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Ingrédients Malate de citrulline, bêta-alanine, créatine monohydrate, L-arginine alpha-cétoglutarate (AKG), antiagglomérant (dioxyde de silicium), caféine, amidon de riz, concentré de jus de betterave rouge, arômes, édulcorants (sucralose, acésulfame K), colorants (E160a, E133, E102*)",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/35aeb274-a091-4b99-a59c-18b27fd64949.png-6940391ebd46d.png"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/35aeb274-a091-4b99-a59c-18b27fd64949.png-6940391ebd46d.png",
+      "flavors": [
+        "TROPICAL",
+        "BLUE GRAPE",
+        "TUTTI FRUTTI",
+        "ICY BLUE RAZZ",
+        "FRUIT PUNCH",
+        "FROZEN BOMBSICLE",
+        "PINEAPPLE HEAD",
+        "COSMIC RAINBOW",
+        "MILLIONS STRAWBERRY",
+        "TWISTED LIMEADE",
+        "ORANGE SLICE",
+        "MILLIONS BUBBLEGUM",
+        "COTTON CANDY",
+        "WATERMELON",
+        "GRAPE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/kevin-levrone-levrolegendary-7kg",
+      "title": "LEVROLEGENDARY 7KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Kevin Levrone",
+      "packageSize": {
+        "value": 7.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Il associe une forte teneur en glucides énergétiques à un apport en protéines, favorisant l’énergie, la récupération et le développement musculaire, tout en restant faible en matières grasses.Idéal pour les hardgainers, les phases de prise de poids et les entraînements intensifs.Valeurs nutritionnelles80 g de protéines pour 400 g de produitForte teneur en glucides énergétiques pour soutenir les performancesContribue à la récupération et au développement musculaireUtilisationMélanger 2 scoops (100 g) avec de l’eau ou du laitÀ consommer après l’entraînement, au réveil ou entre les repas",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/cookies.webp-6952e3ac41015.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/cookies.webp-6952e3ac41015.webp",
+      "flavors": [
+        "COOKIES CREAM",
+        "BANANE",
+        "COOKIES",
+        "CHOCOLATE",
+        "VANILLE",
+        "CARAMEL",
+        "BANOFFEE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/insane-labz-psychotic-220gr",
+      "title": "PSYCHOTIC  214GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "Insane Labz",
+      "packageSize": {
+        "value": 214.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule avancée combine des ingrédients de pointe pour booster l’énergie, la concentration et l’endurance, tout en soutenant la récupération et la performance musculaire.Bénéfices clés Énergie extrême et focus grâce à la caféine anhydre et la R-bêta-méthylphénéthylamine Force et endurance accrues avec la bêta-alanine et la créatine monohydrate Effet rapide ressenti dès 15 à 20 minutes après la prise Clarté mentale et concentration améliorées grâce à la huperzine serrata Soutien à la récupération grâce aux propriétés antioxydantes et anti-inflammatoires Ingrédients clés Psychotic™ Blend (4459 mg) : Bêta-alanine Créatine monohydrate Caféine anhydre AMPiberry™ (Genévrier) R-bêta-méthylphénéthylamine Diméthyléthanolamine Gordonine HCL Extrait de Rauwolfia Vomitoria (90 % Alphayohimbine) Huperzine Serrata Conseils d’utilisation Prendre une dose 20 minutes avant l’entraînement pour un boost d’énergie intense et durable Ne pas dépasser la dose recommandée Conserver dans un endroit frais et sec",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/psycho.webp-68eabd5b382f1.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/psycho.webp-68eabd5b382f1.webp",
+      "flavors": [
+        "BLUE GRAPE",
+        "TUTTI FRUTTI",
+        "MILLIONS STRAWBERRY",
+        "CITRUS BERRY",
+        "SOUR BATCH BROS",
+        "ICY BLUE RAZZ",
+        "FRUIT PUNCH",
+        "FROZEN BOMBSICLE",
+        "PINEAPPLE HEAD",
+        "COSMIC RAINBOW",
+        "TWISTED LIMEADE",
+        "ORANGE SLICE",
+        "MILLIONS BUBBLEGUM",
+        "TROPICAL"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/bpi-iso-hd-22kg",
+      "title": "BPI - ISO HD - 2.2KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BPI Sports",
+      "packageSize": {
+        "value": 2.2,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Sa formule pure et rapidement absorbée apporte 25 g de protéines par scoop, sans glucides ni sucres ajoutés, idéale pour les régimes low-carb ou en période de sèche.Avantages clés : Croissance musculaire sèche : 100 % whey isolate hydrolysée pour maintenir et développer la masse musculaire maigre Récupération rapide : 25 g de protéines par portion pour réparer efficacement les fibres musculaires après l’entraînement Faible en glucides & zéro sucre ajouté : parfait pour gérer les macros et soutenir les régimes stricts Goût premium : texture onctueuse et saveurs gourmandes pour un shake agréable à consommer Qualité testée : protéines vérifiées pour pureté et valeur nutritionnelle Mode d’emploi : Mélanger 1 scoop (≈30 g) avec 200–300 ml d’eau ou de lait À consommer après l’entraînement ou entre les repas selon vos besoins protéiques Pour qui ? Athlètes visant une prise de masse sèche Sportifs désirant optimiser la récupération après l’effort Personnes suivant un régime low-carb ou sèche",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/iso_hd-chocolate_brownie-69serv-ts.webp-68c6ef9fe4407.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/iso_hd-chocolate_brownie-69serv-ts.webp-68c6ef9fe4407.webp",
+      "flavors": [
+        "STRAWBERRY",
+        "CHOCOLATE",
+        "VANILLA",
+        "COOKIES CREAM",
+        "BOURBON VANILLA",
+        "SALTED CARAMEL",
+        "CHOCO-CARAMEL",
+        "COCO-MILK"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/bpi-best-bcaa-300gr",
+      "title": "BEST BCAA 300GR",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BPI Sports",
+      "packageSize": {
+        "value": 300.0,
+        "unit": "g"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "BCAA Powder – Croissance & Récupération Musculaire Soutenez vos objectifs de musculation avec la poudre de BCAA enrichie en CLA ! Formulée pour les hommes et les femmes, elle fournit les acides aminés essentiels qui participent à la croissance, au maintien et à la réparation des fibres musculaires",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/BESTBCAA-30SERVS-FRUITPUNCH_TS.webp-68c42c1c323d7-removebg-preview.webp-68c6e98646ad8.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/BESTBCAA-30SERVS-FRUITPUNCH_TS.webp-68c42c1c323d7-removebg-preview.webp-68c6e98646ad8.webp",
+      "flavors": [
+        "SOUR APPLE",
+        "BLUE RASPBERRY",
+        "GREEN APPLE",
+        "RASPBERRY",
+        "UNFLAVOURED",
+        "200 TABLETS",
+        "MANGO",
+        "180 TABLETS"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    },
+    {
+      "productUrl": "https://www.housenutrition.tn/product/bpi-bulk-muscle-6kg",
+      "title": "BULK MUSCLE  6KG",
+      "brand": "Featured\n                                                                                                                                             BiotechUSA",
+      "brandCanonical": "BPI Sports",
+      "packageSize": {
+        "value": 6.0,
+        "unit": "kg"
+      },
+      "oldPrice": 140.0,
+      "newPrice": 130.0,
+      "description": "Idéal pour les métabolismes rapides, il combine calories, protéines et nutriments essentiels pour soutenir vos entraînements les plus exigeants.Points forts 50 g de protéines de haute qualité par portion → favorise la croissance musculaire et accélère la récupération 820 calories propres → énergie optimale pour vos séances intensives 88 g de glucides complexes → recharge rapide en glycogène et soutien de l’endurance Formule enrichie en BCAA, CLA, fibres et micronutriments → performance et récupération renforcées Goût délicieux (ex",
+      "images": [
+        "https://www.housenutrition.tn/storage/uploads/products/images/bulk-muscle-bpi%20(1).webp-68c6f1bf2bd5d.webp"
+      ],
+      "primaryImage": "https://www.housenutrition.tn/storage/uploads/products/images/bulk-muscle-bpi%20(1).webp-68c6f1bf2bd5d.webp",
+      "flavors": [
+        "COOKIES CREAM",
+        "BANANE",
+        "COOKIES",
+        "CHOCOLATE",
+        "VANILLE",
+        "CARAMEL",
+        "BANOFFEE",
+        "COFFEE FRAPPE"
+      ],
+      "corrections": {
+        "price_swapped": false
+      },
+      "verificationStatus": "ok"
+    }
+  ]
+}

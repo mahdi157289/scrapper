@@ -1,0 +1,41 @@
+Task: Scrape product data from House Nutrition website.
+
+Note: Before execution, create an architectural plan describing the scraping flow, MCP usage, fallback logic, and verification steps.
+
+Context MCPs: context7, puppeteer, sequential thinking, chrome devtools, brightdata mcp.
+
+Step 1: Define Target
+- Website: House Nutrition
+- Brands to collect: [BioTechUSA, Animal, Xtend, Universal Nutrition, SynTech Nutrition, Ronnie Coleman, Yava Labs, Longevity Plus, Real Pharm, Optimum Nutrition, OstroVit, Kong Nutrition, Nutrex, Kevin Levrone, Insane Labz, BPI Sports]
+- Target elements: Product cards
+- Attributes: Product name, Brand, Old Price, New Price, Description, Image URL, Product link
+
+Step 2: Inspect Site Structure
+- Use puppeteer + chrome devtools to analyze DOM.
+- Identify containers (div/li) holding product cards.
+- Note consistent selectors (e.g., .product-card, .brand-name, .price).
+
+Step 3: Scraping Execution
+- Use puppeteer for navigation and rendering.
+- Apply sequential thinking MCP to iterate through product pages.
+- Extract attributes for each product card.
+- Filter results to include only target brands.
+
+Step 4: Fallback System
+- Normalize scraped brand names against corrected list.
+- Retry extraction if attributes are missing.
+- Use brightdata MCP proxy rotation if page load fails.
+- Re-inspect DOM if structure changes.
+
+Step 5: Verification System
+- Cross-check brand names against corrected list.
+- Validate non-empty fields for each product.
+- Flag incomplete or inconsistent records.
+- Add "verification_status" field to each record.
+
+Step 6: Data Handling
+- Store extracted data in JSON/CSV following schema.
+- Ensure both old price and new price are captured.
+
+Step 7: Automation
+- Schedule scraping runs for periodic updates.
